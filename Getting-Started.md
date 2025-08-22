@@ -14,7 +14,6 @@
 
 ```shell
 cd ~/ros2_ws/src/ && git clone https://github.com/Adorno-Lab/sas_robot_driver_unitree_z1 --recursive
-cd sas_robot_driver_unitree_z1
 ```
 
 ```shell
