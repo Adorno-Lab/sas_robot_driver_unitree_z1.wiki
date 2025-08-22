@@ -1,6 +1,9 @@
-Welcome to the sas_robot_driver_unitree_z1 wiki!
 
-* Secure the robot base and connect the power and Ethernet cables
+# Standalone Unitree Z1 configuration
+
+### Secure the robot base and connect the power and Ethernet cables
+
+Follow the [z1 arm](https://support.unitree.com/home/en/Z1_developer/z1) general instructions to install the arm on a solid surface.
 
 <img width="500" alt="r1" src="https://github.com/user-attachments/assets/07239606-79a3-4835-9527-8d0e9afe5949" />
 
@@ -12,8 +15,16 @@ Welcome to the sas_robot_driver_unitree_z1 wiki!
 > <img width="500" alt="image" src="https://github.com/user-attachments/assets/713568c3-97a7-4d31-bc7d-411c4a04592c" />
 
 
-* Set the Ethernet settings
+### Set the Ethernet settings
 
-The default IP address of the Z1 is 192.168.123.110. We need to set up a static 
+Set a static IP in the same range as the IP configured in the file z1_controller/config/config.xml 
 
 <img width="500" alt="r3" src="https://github.com/user-attachments/assets/d64b6503-0ded-4249-82c9-306e6eee9baa" />
+
+### Start the `z1_controller`
+
+```shell
+cd ~/Downloads && git clone https://github.com/unitreerobotics/z1_controller.git --recursive
+
+
+```
