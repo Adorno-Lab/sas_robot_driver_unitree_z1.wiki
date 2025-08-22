@@ -1,3 +1,25 @@
+# Prerequisites for native Ubuntu 24.04 machines 
+
+- ROS 2 Jazzy (We use the folder `~/ros2_ws/` to build packages)
+- [SAS](https://smartarmstack.github.io/)
+- [DQ robotics](https://dqrobotics.github.io) for C++ 
+- [qpOASES](https://github.com/coin-or/qpOASES) + [DQ robotics Interface](https://github.com/dqrobotics/cpp-interface-qpoases)
+
+```shell
+ sudo apt-get install apt-transport-https curl build-essential
+                      cmake mlocate locate git 
+                      libeigen3-dev libboost-all-dev 
+                      software-properties-common
+```
+
+```shell
+cd ~/ros2_ws/src/ && git clone https://github.com/Adorno-Lab/sas_robot_driver_unitree_z1 --recursive
+cd sas_robot_driver_unitree_z1
+```
+
+```shell
+echo "export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:~/ros2_ws/src/sas_robot_driver_unitree_z1/src/z1_sdk/lib/" >> ~/.bashrc
+```
 
 # Standalone Unitree Z1 configuration
 
