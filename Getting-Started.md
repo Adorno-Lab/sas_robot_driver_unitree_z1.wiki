@@ -17,7 +17,11 @@ Follow the [z1 arm](https://support.unitree.com/home/en/Z1_developer/z1) general
 
 ### Set the Ethernet settings
 
-Set a static IP in the same range as the IP configured in the file z1_controller/config/config.xml 
+Set a static IP in the same range as the IP configured in the file `z1_controller/config/config.xml`. For instance, 192.168.123.7.
+> [!NOTE]
+> The IP configured in `z1_controller/config/config.xml` is 192.168.123.110, which is the default IP address of the Z1 arm.
+> If your Z1 unit uses a different IP address, you need to modify the `z1_controller/config/config.xml` accordingly.
+
 
 <img width="500" alt="r3" src="https://github.com/user-attachments/assets/d64b6503-0ded-4249-82c9-306e6eee9baa" />
 
@@ -28,4 +32,6 @@ cd ~/Downloads && git clone https://github.com/unitreerobotics/z1_controller.git
 cd ~/Downloads/z1_controller
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --parallel $(nproc)
+cd build
+./z1_ctrl
 ```
