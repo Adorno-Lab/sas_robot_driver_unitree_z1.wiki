@@ -25,6 +25,7 @@ Set a static IP in the same range as the IP configured in the file z1_controller
 
 ```shell
 cd ~/Downloads && git clone https://github.com/unitreerobotics/z1_controller.git --recursive
-
-
+cd ~/Downloads/z1_controller
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build --parallel $(nproc)
 ```
